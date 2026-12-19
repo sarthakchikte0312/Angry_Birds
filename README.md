@@ -7,13 +7,17 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript)
 ![Physics](https://img.shields.io/badge/Physics-Matter.js-ff7a45?style=flat-square)
 
+## Download the game source
+
+The complete Vite project (React components, TypeScript game engine, MediaPipe hand tracker, Matter.js physics, assets/configuration, and package files) is included in [`gesture-birds-source.zip`](./gesture-birds-source.zip). Download it from the repository, extract it, open the extracted `gesture-birds` folder, and run the commands below.
+
 ## Run locally
 
 Requirements: Node.js 18+ and npm. A webcam is optional; mouse/touch mode works without one.
 
 ```bash
-git clone https://github.com/sarthakchikte0312/Angry_Birds.git
-cd Angry_Birds
+# After extracting gesture-birds-source.zip:
+cd gesture-birds
 npm install
 npm run dev
 ```
